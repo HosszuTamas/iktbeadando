@@ -1,0 +1,95 @@
+body{
+    background: url(kepek/kekesteto.JPG);
+    background-size: cover;
+    color: black;
+    font-size: 16px;
+    font-family:'Times New Roman';
+    line-height: 16px;
+
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "header"
+    "nav"
+    "section"
+    "footer";
+}
+header{
+    grid-area: header;
+    border: 2px blue solid;
+    border-radius: 5px;
+    background-color: lightblue;
+    margin: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+h1{
+    text-align: center;
+    color: blue;
+}
+nav{
+    grid-area: nav;
+    background-color: lightblue;
+    border: 2px blue solid;
+    border-radius: 5px;
+    text-align: center;
+    margin: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    grid-template-areas:
+    "aside article";
+    background-color: lightgreen;
+    border: 2px blue solid;
+    border-radius: 5px;
+}
+aside{
+    grid-area: aside;
+    display: flex;
+    margin: 0 auto;
+    width: 400px;
+    height: 250px;
+    justify-content: center;
+}
+article{
+    grid-area: article;
+}
+article>p{
+    text-align: justify;
+    padding: 10px 10px 5px 0px;
+}
+footer{
+    grid-area: footer;
+    background-color: lightblue;
+    border: 2px blue solid;
+    border-radius: 5px;
+    text-align: center;
+    margin: 15px;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+li{
+    display: inline;
+    padding: 2vw;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+a:hover {
+    background-color:whitesmoke;
+}
+
+
+@media screen and (max-width: 600px) {
+  body {
+    background: url(kepek/kekesteto.JPG);
+    height: 715px;
+    font-size: 20px;
+  }
+}
